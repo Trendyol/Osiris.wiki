@@ -1,8 +1,6 @@
 In order to distribute analytics events to the regarding Analytics Services, SDK allows clients to register their own Event Dispatchers. Every dispatcher is responsible for delivering analytics events to a specific Analytics Service. 
 
-<br>
-<img src="https://user-images.githubusercontent.com/9117082/189352552-bf576f19-c20b-4228-b459-334c7de4362b.png" alt="Event Dispatchers" width="40%"/>
-<br>
+<br><img src="https://user-images.githubusercontent.com/9117082/189352552-bf576f19-c20b-4228-b459-334c7de4362b.png" alt="Event Dispatchers" width="50%"/><br><br>
 
 Decision of which events will be processed in any dispatcher is made in each dispatcher itself. The logic of this decision is implemented in the isSatisfied method specified in EventDispatcher interface.
 
