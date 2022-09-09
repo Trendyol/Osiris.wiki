@@ -5,4 +5,4 @@ Osiris SDK is developed to intercept, manipulate and dispatch application analyt
 Mobile applications work with more than one analytics service in some cases. In this case, some of the events may need to be routed to different analytics services. In addition to that, there could be requirement of some manipulations on event parameters for each analytics service. In this case, letting the events through a middleware before going to the event service allows us to enable these features.
 
 - [Dispatching Events](https://github.com/Trendyol/Osiris/wiki/Dispatching-Events)
-- [Manipulating-Events](https://github.com/Trendyol/Osiris/wiki/Manipulating Events)
+- [Manipulating Events](https://github.com/Trendyol/Osiris/wiki/Manipulating-Events)
